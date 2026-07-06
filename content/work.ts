@@ -18,12 +18,12 @@ export const workItems: WorkItem[] = [
     summary:
       "Analyze how market events affect stock prices based on history.",
     painPoints: [
-      "When market event occurs (e.g. Trump said something on twitter), traders want to know how stock market reacted in the past for their trading decisions.",
-      "Backtesting cannot be done quickly because these events are not stored in databases."
+      "When a market event occurs (e.g. Trump said something on Twitter), traders want to know how the stock market reacted in the past to inform trading decisions.",
+      "Backtesting cannot be done quickly because these events are not stored in databases.",
     ],
     solutions: [
-      "A workflow that ask LLM to query web data that creates an ad-hoc event database for backtesting.",
-      "Shows the sector returns, charts, and tables needed for quick review."
+      "A workflow that asks an LLM to query web data and create an ad hoc event database for backtesting.",
+      "Shows sector returns, charts, and tables needed for quick review.",
     ],
     liveUrl: "https://factsheet-backend-v1-317528908224.us-central1.run.app/app",
     liveLabel: "Open app",
@@ -37,12 +37,12 @@ export const workItems: WorkItem[] = [
     summary:
       "Scans anomalies from 100+ 8/K or 10/K SEC filings automatically.",
     painPoints: [
-      "Research firm / Hedge funds need to read 100+ 8-Ks and 10-Ks a day, which translate to expensive man-hour.",
-      "Hidden or unusual disclosures are easy to miss in manual review."
+      "Research firms and hedge funds need to read 100+ 8-Ks and 10-Ks a day, which translates to expensive manual effort.",
+      "Hidden or unusual disclosures are easy to miss in manual review.",
     ],
     solutions: [
-      "Fully customisable agentic columns that scales your question to 100+ documents at the same time",
-      "Add data sources ranges from financial data to filings data.",
+      "Fully customizable agentic columns that scale your questions across 100+ documents at the same time.",
+      "Add data sources ranging from financial data to filings data.",
     ],
     liveUrl: "https://factsheet-backend-v3-317528908224.us-central1.run.app/sheets/gWp6MC09v8DtYAHdSQPZ",
     liveLabel: "Open work",

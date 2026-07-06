@@ -57,7 +57,7 @@ const experienceItems: ExperienceItem[] = [
     company: "factsheet.ai",
     period: "May 2024 - Present",
     impact:
-      "Deployed an agentic workflow used by 5 investment research firms and hedge funds to review filings, analyze market reactions faster, and backtest sector moves from web data.",
+      "Deployed an agentic workflow used by five investment research firms and hedge funds to review filings, analyze market reactions more quickly, and backtest sector moves from web data.",
   },
   {
     role: "Consulting Director",
@@ -125,13 +125,8 @@ export default function Home() {
         </div>
 
         <p className="mt-7 max-w-xl text-sm leading-6 text-stone-700">
-          I enjoy building things people love.
+          I enjoy building things that people love.
         </p>
-        <p className="mt-3 max-w-xl text-sm leading-6 text-stone-700">
-          Self-taught software engineer, with the blog in the top nav and the
-          rest of the site focused on the profile.
-        </p>
-
         <section className="mt-14 w-full text-left">
           <p className="text-xs font-medium uppercase tracking-[0.28em] text-stone-500">
             Highlight Portfolio
